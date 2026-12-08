@@ -173,7 +173,7 @@
 .font-golos-text {
   font-family: var(--font-golos-text);
 }
-</style>        <link rel="preload" as="style" href="https://zdensmith.github.io/lodki/build/assets/app-DySyWKwm.css" /><link rel="modulepreload" as="script" href="https://zdensmith.github.io/lodki/build/assets/app-YNP3tmPm.js" /><link rel="stylesheet" href="https://zdensmith.github.io/lodki/build/assets/app-DySyWKwm.css" /><script type="module" src="https://zdensmith.github.io/lodki/build/assets/app-YNP3tmPm.js"></script>    </head>
+</style>        <link rel="preload" as="style" href="https://zdensmith.github.io/lodki/build/assets/app-DUGebDid.css" /><link rel="modulepreload" as="script" href="https://zdensmith.github.io/lodki/build/assets/app-C_c4EpNk.js" /><link rel="stylesheet" href="https://zdensmith.github.io/lodki/build/assets/app-DUGebDid.css" /><script type="module" src="https://zdensmith.github.io/lodki/build/assets/app-C_c4EpNk.js"></script>    </head>
     <body class="flex min-h-screen flex-col bg-sky text-ink antialiased">
         <header class="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-6 py-5">
             <a href="https://zdensmith.github.io/lodki/" class="font-display text-lg">Лодки 0,0</a>
@@ -220,7 +220,12 @@
 
     <section class="bg-beer">
         <div class="mx-auto flex max-w-6xl flex-col gap-8 px-6 py-12 sm:gap-12 sm:py-20">
-                            <img src="https://zdensmith.github.io/lodki/images/master-wave.webp" alt="Мастер сидит с удочкой в зелёной надувной лодке и машет рукой" width="1344" height="756" loading="lazy" class="aspect-4/3 w-full rounded-2xl object-cover object-[65%_50%] sm:aspect-video sm:rounded-3xl">
+                            <div data-scroll-video class="relative overflow-hidden rounded-2xl sm:rounded-3xl">
+                    <video src="https://zdensmith.github.io/lodki/videos/master.mp4" poster="https://zdensmith.github.io/lodki/videos/master.webp" width="1280" height="720" muted playsinline controls preload="metadata" aria-label="Видео: мастер вечером сидит в лодке с кружкой безалкогольного пива" class="block aspect-video w-full bg-ink"></video>
+                    <button type="button" hidden class="absolute top-3 right-3 cursor-pointer rounded-full bg-beer px-3 py-1.5 text-sm font-semibold text-ink hover:bg-foam focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-foam sm:top-5 sm:right-5 sm:px-5 sm:py-2.5 sm:text-base">
+                        Включить звук
+                    </button>
+                </div>
             
             <div class="grid gap-5 md:grid-cols-2 md:gap-16">
                 <h2 class="font-display text-3xl leading-tight text-balance sm:text-5xl md:text-4xl lg:text-5xl">
