@@ -1,0 +1,85 @@
+{
+  "_dela-gothic-one-400-normal-AgyGD05y.woff2": {
+    "file": "assets/dela-gothic-one-400-normal-AgyGD05y.woff2",
+    "src": "_dela-gothic-one-400-normal-AgyGD05y.woff2"
+  },
+  "_dela-gothic-one-400-normal-CbgkSwdT.woff": {
+    "file": "assets/dela-gothic-one-400-normal-CbgkSwdT.woff",
+    "src": "_dela-gothic-one-400-normal-CbgkSwdT.woff"
+  },
+  "_dela-gothic-one-400-normal-DJ9SKT-W.woff2": {
+    "file": "assets/dela-gothic-one-400-normal-DJ9SKT-W.woff2",
+    "src": "_dela-gothic-one-400-normal-DJ9SKT-W.woff2"
+  },
+  "_dela-gothic-one-400-normal-qxqiosUh.woff": {
+    "file": "assets/dela-gothic-one-400-normal-qxqiosUh.woff",
+    "src": "_dela-gothic-one-400-normal-qxqiosUh.woff"
+  },
+  "_fonts-B52D92mf.css": {
+    "file": "assets/fonts-B52D92mf.css",
+    "src": "_fonts-B52D92mf.css"
+  },
+  "_golos-text-400-normal-BwL4n7Pb.woff": {
+    "file": "assets/golos-text-400-normal-BwL4n7Pb.woff",
+    "src": "_golos-text-400-normal-BwL4n7Pb.woff"
+  },
+  "_golos-text-400-normal-C7us6pn1.woff2": {
+    "file": "assets/golos-text-400-normal-C7us6pn1.woff2",
+    "src": "_golos-text-400-normal-C7us6pn1.woff2"
+  },
+  "_golos-text-400-normal-Coi1FYaD.woff2": {
+    "file": "assets/golos-text-400-normal-Coi1FYaD.woff2",
+    "src": "_golos-text-400-normal-Coi1FYaD.woff2"
+  },
+  "_golos-text-400-normal-DOuJOmdK.woff": {
+    "file": "assets/golos-text-400-normal-DOuJOmdK.woff",
+    "src": "_golos-text-400-normal-DOuJOmdK.woff"
+  },
+  "_golos-text-500-normal-BQo4s7Kn.woff": {
+    "file": "assets/golos-text-500-normal-BQo4s7Kn.woff",
+    "src": "_golos-text-500-normal-BQo4s7Kn.woff"
+  },
+  "_golos-text-500-normal-BSLQUuP1.woff2": {
+    "file": "assets/golos-text-500-normal-BSLQUuP1.woff2",
+    "src": "_golos-text-500-normal-BSLQUuP1.woff2"
+  },
+  "_golos-text-500-normal-BznAvurO.woff2": {
+    "file": "assets/golos-text-500-normal-BznAvurO.woff2",
+    "src": "_golos-text-500-normal-BznAvurO.woff2"
+  },
+  "_golos-text-500-normal-hXinzVVQ.woff": {
+    "file": "assets/golos-text-500-normal-hXinzVVQ.woff",
+    "src": "_golos-text-500-normal-hXinzVVQ.woff"
+  },
+  "_golos-text-600-normal-B_o32mE8.woff": {
+    "file": "assets/golos-text-600-normal-B_o32mE8.woff",
+    "src": "_golos-text-600-normal-B_o32mE8.woff"
+  },
+  "_golos-text-600-normal-BgvEFMNR.woff": {
+    "file": "assets/golos-text-600-normal-BgvEFMNR.woff",
+    "src": "_golos-text-600-normal-BgvEFMNR.woff"
+  },
+  "_golos-text-600-normal-Bhk8uV1U.woff2": {
+    "file": "assets/golos-text-600-normal-Bhk8uV1U.woff2",
+    "src": "_golos-text-600-normal-Bhk8uV1U.woff2"
+  },
+  "_golos-text-600-normal-lpQ9rVRR.woff2": {
+    "file": "assets/golos-text-600-normal-lpQ9rVRR.woff2",
+    "src": "_golos-text-600-normal-lpQ9rVRR.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-7H2oj8WR.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-YNP3tmPm.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

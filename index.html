@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru" class="motion-safe:scroll-smooth">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Лодки 0,0</title>
+
+                    <meta name="description" content="Рыбацкие лодки, собранные и проклеенные вручную. Делает их большой любитель безалкогольного пива.">
+        
+        <link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-AgyGD05y.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-DJ9SKT-W.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-Coi1FYaD.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-C7us6pn1.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-BznAvurO.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-BSLQUuP1.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-Bhk8uV1U.woff2" type="font/woff2" crossorigin="anonymous" />
+<link rel="preload" as="font" href="https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-lpQ9rVRR.woff2" type="font/woff2" crossorigin="anonymous" />
+<style>
+@font-face {
+  font-family: "Dela Gothic One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-AgyGD05y.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Dela Gothic One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-qxqiosUh.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Dela Gothic One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-DJ9SKT-W.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Dela Gothic One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/dela-gothic-one-400-normal-CbgkSwdT.woff") format("woff");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-Coi1FYaD.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-DOuJOmdK.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-C7us6pn1.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-400-normal-BwL4n7Pb.woff") format("woff");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-BznAvurO.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-BQo4s7Kn.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-BSLQUuP1.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-500-normal-hXinzVVQ.woff") format("woff");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-Bhk8uV1U.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-B_o32mE8.woff") format("woff");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-lpQ9rVRR.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+@font-face {
+  font-family: "Golos Text";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://zdensmith.github.io/lodki/build/assets/golos-text-600-normal-BgvEFMNR.woff") format("woff");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+:root {
+  --font-dela-gothic-one: "Dela Gothic One";
+  --font-golos-text: "Golos Text";
+}
+
+.font-dela-gothic-one {
+  font-family: var(--font-dela-gothic-one);
+}
+
+.font-golos-text {
+  font-family: var(--font-golos-text);
+}
+</style>        <link rel="preload" as="style" href="https://zdensmith.github.io/lodki/build/assets/app-7H2oj8WR.css" /><link rel="modulepreload" as="script" href="https://zdensmith.github.io/lodki/build/assets/app-YNP3tmPm.js" /><link rel="stylesheet" href="https://zdensmith.github.io/lodki/build/assets/app-7H2oj8WR.css" /><script type="module" src="https://zdensmith.github.io/lodki/build/assets/app-YNP3tmPm.js"></script>    </head>
+    <body class="flex min-h-screen flex-col bg-sky text-ink antialiased">
+        <header class="mx-auto flex w-full max-w-6xl items-center justify-between gap-6 px-6 py-5">
+            <a href="https://zdensmith.github.io/lodki/" class="font-display text-lg">Лодки 0,0</a>
+
+            <nav class="flex gap-6 font-medium" aria-label="Разделы">
+                <a href="#boats" class="hidden underline-offset-4 hover:underline sm:block">Лодки</a>
+                <a href="#beer" class="hidden underline-offset-4 hover:underline sm:block">Пиво</a>
+                <a href="#contacts" class="underline-offset-4 hover:underline">Контакты</a>
+            </nav>
+        </header>
+
+        <main class="grow">
+            <section class="overflow-hidden">
+        <div class="lg:grid lg:h-[calc(100svh-4.5rem)] lg:max-h-200 lg:min-h-140 lg:grid-cols-[45fr_55fr]">
+            <div class="flex flex-col items-start justify-center gap-6 px-6 pt-6 pb-10 sm:pt-10 lg:py-10 lg:pr-8 lg:pb-20 lg:pl-[max(1.5rem,calc((100vw-72rem)/2+1.5rem))]">
+                <h1 class="motion-safe:animate-rise font-display text-4xl leading-tight text-balance sm:text-5xl lg:text-[2.75rem] xl:text-5xl">
+                    <span class="block">Ноль градусов в&nbsp;кружке.</span>
+                    <span class="block">Ноль воды в&nbsp;лодке.</span>
+                </h1>
+                <p class="max-w-xl text-lg motion-safe:animate-rise motion-safe:[animation-delay:150ms] sm:text-xl">
+                    Рыбацкие лодки, которые собирает и&nbsp;клеит один человек. Руки у&nbsp;него не&nbsp;дрожат: пиво только безалкогольное.
+                </p>
+                <a href="#contacts" class="motion-safe:animate-rise motion-safe:[animation-delay:300ms] rounded-full bg-ink px-7 py-3.5 font-semibold text-foam hover:bg-buoy focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink">
+                    Поговорить о лодке
+                </a>
+            </div>
+
+            <div class="aspect-square overflow-hidden sm:aspect-video lg:aspect-auto lg:min-h-0">
+                <img src="https://zdensmith.github.io/lodki/images/hero.webp" alt="Мастер сидит в зелёной надувной лодке на реке, в одной руке удочка, в другой бокал безалкогольного пива" fetchpriority="high" class="size-full object-cover object-[55%_100%] motion-safe:animate-sway">
+            </div>
+        </div>
+
+        
+        <svg class="relative -mt-10 block h-10 w-full" aria-hidden="true">
+            <defs>
+                <pattern id="foam" width="104" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M0 40V22C0 8 20 4 32 14 40 0 66 0 74 14 86 4 104 8 104 22v18Z" fill="#fffaf0" />
+                </pattern>
+            </defs>
+            <rect height="40" fill="url(#foam)" class="w-[calc(100%+104px)] motion-safe:animate-drift" />
+        </svg>
+        <div class="relative h-5 bg-foam"></div>
+    </section>
+
+    <section class="bg-beer">
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-6 py-16 sm:py-24 md:grid-cols-5 md:gap-16">
+            <div class="md:col-span-2">
+                                    <svg class="w-full motion-safe:animate-float" viewBox="0 0 520 320" fill="none" role="img" aria-label="Рыбак в красной лодке с удочкой и банкой безалкогольного пива">
+    <g stroke="#12312f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        
+        <path d="M222 182 24 34" />
+        <path d="M24 34v228" stroke-width="2" />
+        <circle cx="24" cy="268" r="10" fill="#c93a22" stroke-width="4" />
+
+        
+        <path d="M222 215c-2-52 6-90 42-90s48 38 46 90Z" fill="#2f6f73" />
+        <circle cx="262" cy="94" r="29" fill="#f3c9a3" />
+        <path d="M246 101h.1" stroke-width="7" />
+        <path d="M212 84c20-7 80-7 102 0M232 79c0-30 12-41 31-41s31 11 31 41" fill="#fffaf0" />
+        <path d="M250 152c-6 22-18 30-34 28" stroke-width="20" />
+        <path d="M250 152c-6 22-18 30-34 28" stroke="#2f6f73" stroke-width="9" />
+
+        
+        <rect x="336" y="104" width="38" height="58" rx="6" fill="#f0aa28" />
+        <path d="M292 150c12 24 34 20 46 -4" stroke-width="20" />
+        <path d="M292 150c12 24 34 20 46 -4" stroke="#2f6f73" stroke-width="9" />
+
+        
+        <path d="M84 204c120 18 260 14 412-24-14 74-52 122-104 122H140c-34 0-50-44-56-98Z" fill="#c93a22" />
+        <path d="M92 234c126 16 256 10 390-22" stroke="#fffaf0" />
+    </g>
+    <text x="355" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#12312f" font-family="sans-serif">0,0</text>
+</svg>
+                            </div>
+
+            <div class="flex flex-col gap-5 text-lg md:col-span-3 sm:text-xl">
+                <h2 class="font-display text-3xl leading-tight text-balance sm:text-5xl">
+                    Мастер, клей и холодное ноль-ноль
+                </h2>
+                <p>Он любит две вещи: рыбацкие лодки и&nbsp;безалкогольное пиво. Лодки собирает и&nbsp;клеит сам, пиво открывает тоже сам.</p>
+                <p>Одно другому не&nbsp;мешает. С&nbsp;безалкогольным можно и&nbsp;шов проклеить ровно, и&nbsp;домой потом доехать за&nbsp;рулём.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="boats" class="bg-foam">
+        <div class="mx-auto flex max-w-6xl flex-col gap-12 px-6 py-16 sm:py-24">
+            <h2 class="max-w-3xl font-display text-3xl leading-tight text-balance sm:text-5xl">Как получается лодка</h2>
+
+            <ol class="grid gap-x-10 md:grid-cols-2">
+                                    <li class="flex gap-5 border-t-3 border-ink py-7">
+                        <span class="w-10 shrink-0 font-display text-3xl text-buoy" aria-hidden="true">1</span>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-semibold">Раскрой</h3>
+                            <p class="text-lg">Сначала разметить и вырезать детали. Спешить некуда, рыба подождёт.</p>
+                        </div>
+                    </li>
+                                    <li class="flex gap-5 border-t-3 border-ink py-7">
+                        <span class="w-10 shrink-0 font-display text-3xl text-buoy" aria-hidden="true">2</span>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-semibold">Сборка</h3>
+                            <p class="text-lg">Детали сходятся вместе, и становится видно, что это лодка.</p>
+                        </div>
+                    </li>
+                                    <li class="flex gap-5 border-t-3 border-ink py-7">
+                        <span class="w-10 shrink-0 font-display text-3xl text-buoy" aria-hidden="true">3</span>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-semibold">Проклейка</h3>
+                            <p class="text-lg">Шов за швом, без пропусков. Вода найдёт любую щель, поэтому мастер ищет её первым.</p>
+                        </div>
+                    </li>
+                                    <li class="flex gap-5 border-t-3 border-ink py-7">
+                        <span class="w-10 shrink-0 font-display text-3xl text-buoy" aria-hidden="true">4</span>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-xl font-semibold">Сушка</h3>
+                            <p class="text-lg">Клей сохнет, торопить его нельзя. Самое время открыть безалкогольное.</p>
+                        </div>
+                    </li>
+                            </ol>
+
+                    </div>
+    </section>
+
+    <section id="beer" class="bg-sky">
+        <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 sm:py-24 md:grid-cols-2 md:gap-16">
+            <div class="flex flex-col gap-5 text-lg sm:text-xl">
+                <h2 class="font-display text-3xl leading-tight text-balance sm:text-5xl">Почему безалкогольное</h2>
+                <p>Потому что вкусно. А&nbsp;ещё потому, что на&nbsp;воде нужна ясная голова, а&nbsp;на&nbsp;рассвете нужно встать.</p>
+                <p>Состав хорошей рыбалки мастер вынес на&nbsp;этикетку.</p>
+            </div>
+
+            
+            <div class="rounded-3xl bg-beer p-3">
+                <div class="flex flex-col gap-6 rounded-2xl border-3 border-ink px-6 py-8 sm:px-8">
+                    <p class="text-center font-display text-8xl leading-none sm:text-9xl">0,0</p>
+                    <dl class="text-lg">
+                                                    <div class="flex justify-between gap-4 border-t-2 border-ink py-3">
+                                <dt>Алкоголь</dt>
+                                <dd class="text-right font-semibold">0,0 %</dd>
+                            </div>
+                                                    <div class="flex justify-between gap-4 border-t-2 border-ink py-3">
+                                <dt>Вода в лодке</dt>
+                                <dd class="text-right font-semibold">0,0 л</dd>
+                            </div>
+                                                    <div class="flex justify-between gap-4 border-t-2 border-ink py-3">
+                                <dt>Спешка</dt>
+                                <dd class="text-right font-semibold">0,0 км/ч</dd>
+                            </div>
+                                                    <div class="flex justify-between gap-4 border-t-2 border-ink py-3">
+                                <dt>Рыба</dt>
+                                <dd class="text-right font-semibold">как повезёт</dd>
+                            </div>
+                                            </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="bg-ink text-foam">
+        <div class="mx-auto grid max-w-6xl gap-10 px-6 py-16 sm:py-24 md:grid-cols-2 md:gap-16">
+            <div class="flex flex-col items-start gap-6">
+                <h2 class="font-display text-3xl leading-tight text-balance sm:text-5xl">Нужна лодка или компания на&nbsp;рыбалку?</h2>
+                <p class="text-lg sm:text-xl">Оставьте заявку, и&nbsp;мастер перезвонит. Если не&nbsp;сразу, значит, клеит.</p>
+
+                            </div>
+
+            
+                            <div role="status" data-form-success  hidden  class="flex flex-col gap-3 self-start rounded-2xl bg-beer p-8 text-lg text-ink">
+                    <p class="font-display text-2xl">Заявка отправлена</p>
+                    <p>Мастер прочитает её и&nbsp;перезвонит. А&nbsp;пока можно открыть безалкогольное.</p>
+                </div>
+            
+                            <p class="self-start rounded-2xl border-3 border-beer p-8 text-lg">Форма заявок скоро заработает. Загляните чуть позже.</p>
+                    </div>
+    </section>
+        </main>
+
+        <footer class="bg-ink text-foam">
+            <div class="mx-auto max-w-6xl border-t border-foam/20 px-6 py-6 text-sm text-foam/75">
+                &copy; 2026 Лодки 0,0
+            </div>
+        </footer>
+    </body>
+</html>
